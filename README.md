@@ -1,0 +1,4 @@
+AI Chatbot for Enhanced Education  
+
+Project Overvie
+The project introduces a smart conversational system designed to improve the digital learning experience by automating the extraction and transformation of educational content, such as research PDFs and YouTube lectures, into structured and personalized study materials. It aims to support diverse learning styles by generating text summaries, interactive quizzes, visual slides, and audio podcasts within a single interface. To achieve this, the system leverages Large Language Models (LLMs) integrated with the Model Context Protocol (MCP) inside the Cursor environment. This architecture dynamically connects the chatbot to various specialized MCP servers, including DuckDuckGo for web searches, Semantic Scholar for academic research, a YouTube Transcript Extractor, a Notion PowerPoint Generator, Gemini-Imagen for image generation, and MiniMax for text-to-speech capabilities.
